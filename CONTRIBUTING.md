@@ -1,7 +1,7 @@
 # Lightroom Classic
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Lightroom-Classic-Latest-Version-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Lightroom-Classic-Latest-Version-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Lightroom Classic is a creative graphic design and photo editing suite delivering precision vector tools, non-destructive layer editing, and RAW image processing.
